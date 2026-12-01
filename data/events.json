@@ -36,7 +36,7 @@
    "all_day": false,
    "end": "2026-12-02T20:00:00+01:00",
    "id": "5h0pa1qidjs9uah9p0p8jmc234@google.com@2026-12-02T16:30:00+01:00",
-   "image": "data/img/f07ce6a6f23a6040.webp",
+   "image": "data/img/e4e6f161584f548f.webp",
    "link": "https://www.startivestfold.no/liste-aktiviteter?eventID=28120",
    "location": "Colab, Kongegata 29, 3256 Larvik",
    "organisers": [
@@ -99,7 +99,7 @@
    "all_day": false,
    "end": "2026-12-09T12:00:00+01:00",
    "id": "38drlj8if8l5c8f3f0p9v2q41v@google.com@2026-12-09T09:00:00+01:00",
-   "image": "data/img/289b6d8c9751b395.webp",
+   "image": "data/img/42b0dcc4ebf88b58.webp",
    "link": "https://www.startivestfold.no/liste-aktiviteter?eventID=26948",
    "location": "Webinar",
    "organisers": [
@@ -135,7 +135,7 @@
    "all_day": false,
    "end": "2026-12-09T21:00:00+01:00",
    "id": "70ltkm4t3hvhqlj81s0fmade72@google.com@2026-12-09T18:00:00+01:00",
-   "image": "data/img/6f3e8deacdac2b8f.webp",
+   "image": "data/img/9d47e7d9b5666476.webp",
    "link": "https://www.startivestfold.no/liste-aktiviteter?eventID=23947",
    "location": "Gründerhuset Hi5, Tønsberg",
    "organisers": [
@@ -334,5 +334,5 @@
    "title_parts": null
   }
  ],
- "generated": "2026-11-27T05:03:41+01:00"
+ "generated": "2026-12-01T03:06:14+01:00"
 }
