@@ -55,8 +55,8 @@
   },
   {
    "all_day": false,
-   "end": "2026-12-02T21:00:00+01:00",
-   "id": "89097313-2765-4011-AD7A-3E15EF228057@2026-12-02T18:30:00+01:00",
+   "end": "2026-12-03T21:00:00+01:00",
+   "id": "89097313-2765-4011-AD7A-3E15EF228057@2026-12-03T18:30:00+01:00",
    "image": "data/img/8c366266de8d1d21.webp",
    "link": "https://www.tfnf.no/liste-arrangementer?aiaften-28335",
    "location": "Friends at Work AS, Storgaten 30, 3126 Tønsberg, Norway",
@@ -70,7 +70,7 @@
    "place": "Friends at Work AS, Storgaten 30, 3126 Tønsberg",
    "place_kind": "away",
    "qr": "data/qr/24b85f56de3290f1.svg",
-   "start": "2026-12-02T18:30:00+01:00",
+   "start": "2026-12-03T18:30:00+01:00",
    "title": "AI:Aften – hva skjedde med AI i 2026, og hva kommer i 2027?",
    "title_parts": null
   },
@@ -334,5 +334,5 @@
    "title_parts": null
   }
  ],
- "generated": "2026-12-01T03:06:14+01:00"
+ "generated": "2026-12-01T11:31:40+01:00"
 }
