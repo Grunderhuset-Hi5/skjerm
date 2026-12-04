@@ -4,27 +4,6 @@
  "events": [
   {
    "all_day": false,
-   "end": "2026-12-04T10:00:00+01:00",
-   "id": "7475B54E-FCAF-41F1-9326-D190A5B9F77C@2026-12-04T08:00:00+01:00",
-   "image": "data/img/2e10d5b557efe502.webp",
-   "link": "https://www.tfnf.no/liste-arrangementer?to-ansatte-og-en-flate-av-ai-agenter-effektiviteten-til-et-selskap-pa-over-10-personer-28417",
-   "location": "Stasjonen Business Lounge, Tollbodgaten 22",
-   "organisers": [
-    {
-     "logo": "assets/partners/tfnf.png",
-     "name": "Tønsberg og Færder Næringsforening",
-     "scale": 2.0
-    }
-   ],
-   "place": "Stasjonen Business Lounge, Tollbodgaten 22",
-   "place_kind": "away",
-   "qr": "data/qr/903d400e6fc10b2d.svg",
-   "start": "2026-12-04T08:00:00+01:00",
-   "title": "To ansatte og en flåte av AI-agenter – effektiviteten til et selskap på over 10 personer",
-   "title_parts": null
-  },
-  {
-   "all_day": false,
    "end": "2026-12-09T12:00:00+01:00",
    "id": "38drlj8if8l5c8f3f0p9v2q41v@google.com@2026-12-09T09:00:00+01:00",
    "image": "data/img/42b0dcc4ebf88b58.webp",
@@ -300,5 +279,5 @@
    "title_parts": null
   }
  ],
- "generated": "2026-12-04T05:03:41+01:00"
+ "generated": "2026-12-04T21:52:40+01:00"
 }
