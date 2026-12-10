@@ -4,36 +4,6 @@
  "events": [
   {
    "all_day": false,
-   "end": "2026-12-10T15:55:00+01:00",
-   "id": "D4DE22A9-53B3-484C-97F3-BD72CF6E4FD8@2026-12-10T12:00:00+01:00",
-   "image": null,
-   "link": null,
-   "location": "Gründerhuset Hi5, Rådhusgaten 1, 3126 Tønsberg, Norway",
-   "organisers": [],
-   "place": null,
-   "place_kind": null,
-   "qr": null,
-   "start": "2026-12-10T12:00:00+01:00",
-   "title": "Julelunsj Gründerhuset Hi5",
-   "title_parts": null
-  },
-  {
-   "all_day": false,
-   "end": "2026-12-10T19:00:00+01:00",
-   "id": "B1F58777-3797-484E-BF1F-7E29648572D6@2026-12-10T16:00:00+01:00",
-   "image": null,
-   "link": null,
-   "location": "",
-   "organisers": [],
-   "place": null,
-   "place_kind": null,
-   "qr": null,
-   "start": "2026-12-10T16:00:00+01:00",
-   "title": "Afterwork Gründerhuset Hi5",
-   "title_parts": null
-  },
-  {
-   "all_day": false,
    "end": "2027-01-06T12:30:00+01:00",
    "id": "_8cs4ccq58h2j6b9n74pj6b9k712j4b9o6t0j2b9g6gp46gi58h344dho8o_R20261202T103000@google.com@2027-01-06T11:30:00+01:00",
    "image": "data/img/4847208a716bbb46.webp",
@@ -207,5 +177,5 @@
    "title_parts": null
   }
  ],
- "generated": "2026-12-10T04:04:00+01:00"
+ "generated": "2026-12-10T23:46:51+01:00"
 }
