@@ -4,27 +4,6 @@
  "events": [
   {
    "all_day": false,
-   "end": "2026-12-09T21:00:00+01:00",
-   "id": "70ltkm4t3hvhqlj81s0fmade72@google.com@2026-12-09T18:00:00+01:00",
-   "image": "data/img/9d47e7d9b5666476.webp",
-   "link": "https://www.startivestfold.no/liste-aktiviteter?eventID=23947",
-   "location": "Gründerhuset Hi5, Tønsberg",
-   "organisers": [
-    {
-     "logo": "assets/partners/start-i-vestfold.svg",
-     "name": "Start i Vestfold",
-     "scale": 0.85
-    }
-   ],
-   "place": null,
-   "place_kind": null,
-   "qr": "data/qr/af7972918ab49b58.svg",
-   "start": "2026-12-09T18:00:00+01:00",
-   "title": "Introkurs: Klar - Ferdig - Start",
-   "title_parts": null
-  },
-  {
-   "all_day": false,
    "end": "2026-12-10T15:55:00+01:00",
    "id": "D4DE22A9-53B3-484C-97F3-BD72CF6E4FD8@2026-12-10T12:00:00+01:00",
    "image": null,
@@ -228,5 +207,5 @@
    "title_parts": null
   }
  ],
- "generated": "2026-12-09T12:25:19+01:00"
+ "generated": "2026-12-10T04:04:00+01:00"
 }
