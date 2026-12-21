@@ -4,6 +4,27 @@
  "events": [
   {
    "all_day": false,
+   "end": "2027-01-06T11:00:00+01:00",
+   "id": "3521FF6A-E7F9-4481-9B76-3BB37544D76E@2027-01-06T09:00:00+01:00",
+   "image": null,
+   "link": "https://startivestfold.no/aktiviteter/webinar-introkurs-klar-ferdig-start-102045",
+   "location": "Webinar",
+   "organisers": [
+    {
+     "logo": "assets/partners/start-i-vestfold.svg",
+     "name": "Start i Vestfold",
+     "scale": 0.85
+    }
+   ],
+   "place": "Webinar",
+   "place_kind": "online",
+   "qr": "data/qr/7d21e1010f8eaebe.svg",
+   "start": "2027-01-06T09:00:00+01:00",
+   "title": "START: Introkurs Klar – Ferdig – Start",
+   "title_parts": null
+  },
+  {
+   "all_day": false,
    "end": "2027-01-06T12:30:00+01:00",
    "id": "_8cs4ccq58h2j6b9n74pj6b9k712j4b9o6t0j2b9g6gp46gi58h344dho8o_R20261202T103000@google.com@2027-01-06T11:30:00+01:00",
    "image": "data/img/4847208a716bbb46.webp",
@@ -42,6 +63,27 @@
   },
   {
    "all_day": false,
+   "end": "2027-01-12T11:30:00+01:00",
+   "id": "BFAC38CA-D798-4E60-93A9-E4D31C2DE84C@2027-01-12T09:30:00+01:00",
+   "image": null,
+   "link": "https://startivestfold.no/aktiviteter/webinar-digital-markedsforing-for-grundere-28483",
+   "location": "Webinar",
+   "organisers": [
+    {
+     "logo": "assets/partners/start-i-vestfold.svg",
+     "name": "Start i Vestfold",
+     "scale": 0.85
+    }
+   ],
+   "place": "Webinar",
+   "place_kind": "online",
+   "qr": "data/qr/b2178199c6200804.svg",
+   "start": "2027-01-12T09:30:00+01:00",
+   "title": "START: Digital markedsføring for gründere",
+   "title_parts": null
+  },
+  {
+   "all_day": false,
    "end": "2027-01-14T15:00:00+01:00",
    "id": "4epvumlf34u2mr2j0ve61a7kij@google.com@2027-01-14T14:00:00+01:00",
    "image": null,
@@ -68,6 +110,48 @@
    "qr": null,
    "start": "2027-01-14T16:00:00+01:00",
    "title": "Afterwork Gründerhuset Hi5",
+   "title_parts": null
+  },
+  {
+   "all_day": false,
+   "end": "2027-01-21T12:00:00+01:00",
+   "id": "D275690B-E849-4A4A-ABDF-DC449612BEFC@2027-01-21T09:00:00+01:00",
+   "image": null,
+   "link": "https://startivestfold.no/aktiviteter/webinar-design-med-canva-for-nybegynnere-102248",
+   "location": "Webinar",
+   "organisers": [
+    {
+     "logo": "assets/partners/start-i-vestfold.svg",
+     "name": "Start i Vestfold",
+     "scale": 0.85
+    }
+   ],
+   "place": "Webinar",
+   "place_kind": "online",
+   "qr": "data/qr/5895a41ad62afa48.svg",
+   "start": "2027-01-21T09:00:00+01:00",
+   "title": "START: Design med Canva for nybegynnere",
+   "title_parts": null
+  },
+  {
+   "all_day": false,
+   "end": "2027-01-22T20:00:00+01:00",
+   "id": "2C5FD8CE-9548-4CD0-863C-93F84A2B0370@2027-01-22T17:00:00+01:00",
+   "image": null,
+   "link": "https://startivestfold.no/aktiviteter/globale-grundere-etablererkurs-28263",
+   "location": "Gründeriet, Sandefjord",
+   "organisers": [
+    {
+     "logo": "assets/partners/start-i-vestfold.svg",
+     "name": "Start i Vestfold",
+     "scale": 0.85
+    }
+   ],
+   "place": "Gründeriet, Sandefjord",
+   "place_kind": "away",
+   "qr": "data/qr/4c96f4c0dfc9df2d.svg",
+   "start": "2027-01-22T17:00:00+01:00",
+   "title": "START: Globale Gründere – etablererkurs",
    "title_parts": null
   },
   {
@@ -207,5 +291,5 @@
    "title_parts": null
   }
  ],
- "generated": "2026-12-11T16:08:54+01:00"
+ "generated": "2026-12-21T14:31:57+01:00"
 }
