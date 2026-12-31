@@ -85,6 +85,21 @@
   {
    "all_day": false,
    "end": "2027-01-14T15:00:00+01:00",
+   "id": "FA205C23-A107-4329-B0A3-2A4DE0C04F7C@2027-01-14T09:00:00+01:00",
+   "image": null,
+   "link": null,
+   "location": "Forsmannsenteret, Dronningens gate 24, rom 218, Sandefjord",
+   "organisers": [],
+   "place": "Forsmannsenteret, Dronningens gate 24, rom 218, Sandefjord",
+   "place_kind": "away",
+   "qr": null,
+   "start": "2027-01-14T09:00:00+01:00",
+   "title": "START-kurs: Fra idé til marked (Sandefjord) – dag 2",
+   "title_parts": null
+  },
+  {
+   "all_day": false,
+   "end": "2027-01-14T15:00:00+01:00",
    "id": "4epvumlf34u2mr2j0ve61a7kij@google.com@2027-01-14T14:00:00+01:00",
    "image": null,
    "link": null,
@@ -110,6 +125,36 @@
    "qr": null,
    "start": "2027-01-14T16:00:00+01:00",
    "title": "Afterwork Gründerhuset Hi5",
+   "title_parts": null
+  },
+  {
+   "all_day": false,
+   "end": "2027-01-20T20:00:00+01:00",
+   "id": "0971BCCF-91B3-49FF-B834-CB772727B6D7@2027-01-20T14:00:00+01:00",
+   "image": null,
+   "link": null,
+   "location": "Gründerhuset Horten, Torggata 9, Horten",
+   "organisers": [],
+   "place": null,
+   "place_kind": null,
+   "qr": null,
+   "start": "2027-01-20T14:00:00+01:00",
+   "title": "START-kurs: Fra idé til marked (Horten) – dag 1",
+   "title_parts": null
+  },
+  {
+   "all_day": false,
+   "end": "2027-01-21T15:00:00+01:00",
+   "id": "E18C0CED-B59E-4A04-85D1-1F67E8B51B8B@2027-01-21T09:00:00+01:00",
+   "image": null,
+   "link": null,
+   "location": "Bærekraftsfabrikken, Horten",
+   "organisers": [],
+   "place": "Bærekraftsfabrikken, Horten",
+   "place_kind": "away",
+   "qr": null,
+   "start": "2027-01-21T09:00:00+01:00",
+   "title": "START-kurs: Fra idé til marked (Horten) – dag 2",
    "title_parts": null
   },
   {
@@ -179,6 +224,21 @@
   },
   {
    "all_day": false,
+   "end": "2027-02-03T18:00:00+01:00",
+   "id": "AB13CDD1-2A7A-4014-9FCE-88AEB7AAD01C@2027-02-03T12:00:00+01:00",
+   "image": null,
+   "link": null,
+   "location": "Langgaten 45 B, Holmestrand",
+   "organisers": [],
+   "place": "Langgaten 45 B, Holmestrand",
+   "place_kind": "away",
+   "qr": null,
+   "start": "2027-02-03T12:00:00+01:00",
+   "title": "START-kurs: Fra idé til marked (Holmestrand) – dag 1",
+   "title_parts": null
+  },
+  {
+   "all_day": false,
    "end": "2027-02-03T16:00:00+01:00",
    "id": "_88p36dhp852k4ba364ok6b9k60qk2ba264pk8ba468ojgh1k7513ccq170_R20261202T120000@google.com@2027-02-03T13:00:00+01:00",
    "image": "data/img/fb9d29437b429115.webp",
@@ -190,6 +250,21 @@
    "qr": "data/qr/d495b8db141f1916.svg",
    "start": "2027-02-03T13:00:00+01:00",
    "title": "Onsdagsressursene",
+   "title_parts": null
+  },
+  {
+   "all_day": false,
+   "end": "2027-02-04T15:00:00+01:00",
+   "id": "E439E8AA-D6FD-4A0B-9463-FE73001E71B4@2027-02-04T09:00:00+01:00",
+   "image": null,
+   "link": null,
+   "location": "Langgaten 45 B, Holmestrand",
+   "organisers": [],
+   "place": "Langgaten 45 B, Holmestrand",
+   "place_kind": "away",
+   "qr": null,
+   "start": "2027-02-04T09:00:00+01:00",
+   "title": "START-kurs: Fra idé til marked (Holmestrand) – dag 2",
    "title_parts": null
   },
   {
@@ -247,6 +322,21 @@
   },
   {
    "all_day": false,
+   "end": "2027-03-03T18:00:00+01:00",
+   "id": "61DFDD72-2F77-47D1-A615-5ED79D40D945@2027-03-03T12:00:00+01:00",
+   "image": null,
+   "link": null,
+   "location": "Gründerhuset Hi5, Rådhusgaten 1, Tønsberg",
+   "organisers": [],
+   "place": null,
+   "place_kind": null,
+   "qr": null,
+   "start": "2027-03-03T12:00:00+01:00",
+   "title": "START-kurs: Fra idé til marked (Tønsberg) – dag 1",
+   "title_parts": null
+  },
+  {
+   "all_day": false,
    "end": "2027-03-03T16:00:00+01:00",
    "id": "_88p36dhp852k4ba364ok6b9k60qk2ba264pk8ba468ojgh1k7513ccq170_R20261202T120000@google.com@2027-03-03T13:00:00+01:00",
    "image": "data/img/fb9d29437b429115.webp",
@@ -262,34 +352,19 @@
   },
   {
    "all_day": false,
-   "end": "2027-03-11T15:00:00+01:00",
-   "id": "4epvumlf34u2mr2j0ve61a7kij@google.com@2027-03-11T14:00:00+01:00",
+   "end": "2027-03-04T15:00:00+01:00",
+   "id": "8593FE81-B3BB-4B65-ACB5-CAAB9C77E326@2027-03-04T09:00:00+01:00",
    "image": null,
    "link": null,
-   "location": "Gründerhuset Hi5, Rådhusgaten 1, 3126 Tønsberg, Norway",
+   "location": "Gründerhuset Hi5, Rådhusgaten 1, Tønsberg",
    "organisers": [],
    "place": null,
    "place_kind": null,
    "qr": null,
-   "start": "2027-03-11T14:00:00+01:00",
-   "title": "Allmøte Gründerhuset Hi5",
-   "title_parts": null
-  },
-  {
-   "all_day": false,
-   "end": "2027-03-11T19:00:00+01:00",
-   "id": "B1F58777-3797-484E-BF1F-7E29648572D6@2027-03-11T16:00:00+01:00",
-   "image": null,
-   "link": null,
-   "location": "",
-   "organisers": [],
-   "place": null,
-   "place_kind": null,
-   "qr": null,
-   "start": "2027-03-11T16:00:00+01:00",
-   "title": "Afterwork Gründerhuset Hi5",
+   "start": "2027-03-04T09:00:00+01:00",
+   "title": "START-kurs: Fra idé til marked (Tønsberg) – dag 2",
    "title_parts": null
   }
  ],
- "generated": "2026-12-21T14:31:57+01:00"
+ "generated": "2026-12-31T13:31:29+01:00"
 }
